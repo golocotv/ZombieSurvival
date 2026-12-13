@@ -23,3 +23,15 @@ Major release because it changes how the game plays. Review found the 3.0 game c
 - All numbers are provisional and live in `js/config.js`.
 Tests: `npm test`, 10 automated tests in Node. In 30 seeded games a scripted player that never chops or builds lost all 30; a scripted player that chops, builds, repairs and opens chests won 27. Not tested on a real iPad or desktop browser yet.
 Known gap: for a player with strong aim, walls still change the result little; the scripted player without walls won 26 of 30. Making walls decisive needs a design decision.
+
+## Version 4.1
+Graphics update. Game rules and balance are unchanged; only drawing and the on-screen stats changed.
+- Forest: textured ground with ferns, flowers and pebbles; broadleaf and pine trees with layered canopies; shaded rocks with moss; soft shadows; the map edge fades into darkness.
+- Night lighting: the forest goes dark and the campfire lights a circle around it that shrinks as fuel runs low. The player sees a little around them, bullets light their path, and the last 12 seconds of each day fade toward dusk.
+- Campfire: stone ring, logs, animated flames and sparks; flames shrink with fuel and smoke appears when zombies damage the fire.
+- Zombies: each type has its own look. Normal shambles with arms reaching out, Fast is lean and crouched, Tank is a hulk with scrap-metal plates, Boss has a ragged cloak, bone spikes, horns and a red aura. Eyes glow in the dark. Hits flash white and defeated zombies leave a fading dust cloud (no gore).
+- Player: survivor with backpack and scarf, holding the current weapon (Axe, Sword, Pistol, Shotgun or Rifle); melee swings show an arc; the screen edge flashes red when hurt and pulses when health is low.
+- Walls are wooden palisades that show cracks and gaps as they are damaged. Chests glint, loot bobs, and the night pistol glows by the fire.
+- HUD: day or night and time left in large text, meters for fire fuel, fire health and player health (red when low), and wood, food, ammo and weapon on their own row. Notices show above the player.
+- Performance: scenery is painted once into cached images; the light layer is drawn at half resolution.
+Tests: `npm test`, 13 automated tests, including a new drawing smoke test with a fake canvas. No browser was available where this was built, so it was not checked in a real browser or on an iPad. Preview images were drawn with a small software canvas in Node; they are close but not exact, and they do not show the HUD, which is HTML.
