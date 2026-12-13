@@ -1,5 +1,5 @@
 # Test plan
-No tests executed yet; implementation does not exist.
+Automated rule and balance tests run with `npm test` (see `tests/`). Device and browser checks below are still manual.
 ## Acceptance checks
 - Desktop and iPad: movement, manual aiming, attack, responsive layout and no accidental page scrolling during play.
 - Forest: camera explores large map; each approved environment feature appears and behaves according to finalized rules.
