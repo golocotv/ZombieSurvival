@@ -11,8 +11,8 @@ Joystick tracks the touch identifier instead of pointer capture (from commit his
 ## Version 3.0
 Exploration chests, Sword, Shotgun and Rifle, player health and food, upgrades after each night, ten nights (from commit history; not recorded at the time).
 
-## Version 3.1
-Review found the 3.0 game could be won by standing at the fire and shooting, without chopping or building, and that a complete wall ring let about 14% of zombies through.
+## Version 4.0
+Major release because it changes how the game plays. Review found the 3.0 game could be won by standing at the fire and shooting, without chopping or building, and that a complete wall ring let about 14% of zombies through.
 - Code split into modules (`js/`); game rules have no DOM and use a seeded random generator.
 - Walls: each of the 8 slots now blocks its whole 45-degree arc, so a full ring has no gaps.
 - Day matters: faster fuel use (15 fuel per wood), less free ammo (pistol pickup 10 + 2 per night, 30% chance of 5 ammo per kill, 6 ammo in chests), chopping takes 3 hits per tree with a short delay, zombies arrive in packs from one direction.

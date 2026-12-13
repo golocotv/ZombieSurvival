@@ -1,7 +1,7 @@
 // Gameplay tuning. Every number here is PROVISIONAL (see GAME_DESIGN.md "Open decisions")
 // and needs the designer's approval. Balance was checked with the bots in tests/.
 
-export const VERSION = '3.1';
+export const VERSION = '4.0';
 
 export const MAP = { size: 2200, center: 1100, trees: 180, rocks: 35, chests: 22 };
 
