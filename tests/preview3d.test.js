@@ -1,0 +1,12 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import * as THREE from '../preview-3d/vendor/three.module.min.js';
+import {Controls} from '../preview-3d/controls.js';
+import {moveRelative,movePlayer,nearestTree,finishGather,cameraClearance} from '../preview-3d/simulation.js';
+import {createCharacter} from '../preview-3d/character.js';
+import {createWorld} from '../preview-3d/world.js';
+test('independent move, look, and run contacts release without sticking',()=>{const c=new Controls();assert(c.beginMove(1));c.move(1,1,1);assert(Math.abs(Math.hypot(c.movement().x,c.movement().y)-1)<1e-6);assert(c.beginLook(2));c.look(2,4,5);c.runId=3;assert(!c.beginMove(4));c.release(2);assert(c.running);assert(c.movement().x>0);assert.deepEqual(c.readLook(),{x:4,y:5});c.release(1);assert.deepEqual(c.movement(),{x:0,y:0});c.reset();assert(!c.running);});
+test('camera relative movement, collision, and camera shortening',()=>{const forward=moveRelative(0,-1,Math.PI/2);assert(Math.abs(forward.x-1)<1e-6);assert(Math.abs(forward.z)<1e-6);const obstacles=[{x:0,z:1,r:.4,s:1,hits:3}];const p=movePlayer({x:0,z:0},0,.8,obstacles);assert(Math.hypot(p.x,p.z-1)>=.6699);assert(cameraClearance({x:0,z:0},{x:0,z:1},5,obstacles)<2);});
+test('tree gathering uses range and cannot harvest depleted trees',()=>{const trees=[{x:1,z:0,hits:3},{x:5,z:0,hits:3}];assert.equal(nearestTree(trees,0,0),trees[0]);for(let i=0;i<3;i++)assert(finishGather(trees[0]));assert(!finishGather(trees[0]));assert.equal(nearestTree(trees,0,0),null);});
+test('3D character has finite meshes and animated articulated joints',()=>{const c=createCharacter();for(const state of ['IDLE','WALK','RUN','GATHER']){for(let i=0;i<60;i++)c.animate(1/60,state,3,i/60);c.root.updateMatrixWorld(true);c.root.traverse(o=>assert(o.matrixWorld.elements.every(Number.isFinite)));}const bounds=new THREE.Box3().setFromObject(c.root);assert(bounds.max.y>1.65&&bounds.max.y<2.6);assert(bounds.min.y>-.4);});
+test('seeded forest builds instanced meshes and depletion/reset works',()=>{const scene=new THREE.Scene(),w=createWorld(scene),second=createWorld(new THREE.Scene());assert(w.trees.length>150);assert.deepEqual(w.trees,second.trees);const t=w.trees[0];for(let i=0;i<3;i++)finishGather(t);w.updateTree(t);assert.equal(t.hits,0);w.reset();assert.equal(t.hits,3);assert(scene.children[0].children.some(m=>m.isInstancedMesh));});

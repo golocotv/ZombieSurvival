@@ -1,0 +1,11 @@
+export const WALK_SPEED=2.05,RUN_SPEED=3.9,GATHER_REACH=2.0,GATHER_SECONDS=.85,PLAYER_RADIUS=.27;
+export const clamp=(x,a,b)=>Math.min(b,Math.max(a,x));
+export function moveRelative(x,y,yaw){return {x:x*Math.cos(yaw)-y*Math.sin(yaw),z:x*Math.sin(yaw)+y*Math.cos(yaw)};}
+export function nearestTree(trees,x,z,reach=GATHER_REACH){let best=null,d=reach;for(const t of trees){if(t.hits<=0)continue;const dist=Math.hypot(t.x-x,t.z-z);if(dist<d){best=t;d=dist;}}return best;}
+export function movePlayer(pos,dx,dz,obstacles,limit=49){
+  let x=clamp(pos.x+dx,-limit,limit),z=clamp(pos.z+dz,-limit,limit);
+  for(const o of obstacles){if(o.hits===0)continue;let vx=x-o.x,vz=z-o.z;const d=Math.hypot(vx,vz),r=o.r+PLAYER_RADIUS;if(d<r){if(d<1e-6){vx=pos.x-o.x||1;vz=pos.z-o.z;}const len=Math.hypot(vx,vz);x=o.x+vx/len*r;z=o.z+vz/len*r;}}
+  return {x:clamp(x,-limit,limit),z:clamp(z,-limit,limit)};
+}
+export function cameraClearance(target,dir,max,obstacles){let distance=max;for(const o of obstacles){if(o.hits===0)continue;const x=o.x-target.x,z=o.z-target.z;const along=x*dir.x+z*dir.z;if(along<=0||along>=distance)continue;const perpendicular=Math.hypot(x-along*dir.x,z-along*dir.z);const radius=(o.hits!==undefined?Math.max(o.r,.75*o.s):o.r)+.24;if(perpendicular<radius)distance=Math.min(distance,Math.max(.75,along-Math.sqrt(radius*radius-perpendicular*perpendicular)-.12));}return distance;}
+export function finishGather(tree){if(!tree||tree.hits<=0)return false;tree.hits--;return true;}

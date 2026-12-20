@@ -3,7 +3,7 @@
 A browser-based survival game: gather supplies by day, protect the campfire and defend against escalating zombies at night.
 
 - [Play current release (4.1)](https://golocotv.github.io/ZombieSurvival/)
-- Next proposed milestone: 5.0, an original low-poly third-person 3D edition. Documentation phase only; existing game remains unchanged.
+- Next proposed milestone: 5.0, an original low-poly third-person 3D edition. Isolated [3D prototype preview](https://golocotv.github.io/ZombieSurvival/preview-3d/) for character and forest review; existing game remains unchanged.
 
 ## Design documents
 - [GOAL.md](GOAL.md) — vision and requirements
