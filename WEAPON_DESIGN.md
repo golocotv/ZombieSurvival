@@ -19,3 +19,6 @@ Manual shooting; a weapon spawns near the campfire at night. Alternative weapons
 | Laser gun | Futuristic energy attack |
 ## Controls
 Proposed desktop mouse aiming and click to attack; touch aim direction and separate fire control on iPad. No automatic targeting. Damage, ammo, reloads, unlock order, inventory limits and weapon persistence are TBD. All mechanics are fictional game abstractions.
+
+## 3D transition (proposed)
+The initial preview needs only a simple original low-poly axe representation and a readable gathering motion. During survival integration, represent the five currently implemented weapons (Axe, Sword, Pistol, Shotgun and Rifle) in 3D and preserve their existing game-state behavior. The twelve-weapon approved roster remains the target; unfinished weapons stay on the backlog. Attach held items to appropriate hand/rig points. Manual aiming and shooting remain required; evaluate a third-person aim reticle and separate fire control before combat integration. No balance or inventory changes are implied.

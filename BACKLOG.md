@@ -1,11 +1,23 @@
 # Development backlog
-All implementation items pending. Proposed sequencing, not a reduction of approved scope.
-- [ ] P0 Confirm open gameplay decisions and acceptance targets.
-- [ ] P1 Build responsive top-down renderer, scrolling forest and manual movement/aim controls.
-- [ ] P1 Implement day/night loop, tree chopping, wood, campfire fuel/health, wall build/repair.
-- [ ] P1 Implement night weapon spawn, normal zombies, combat, meat and random loot, win/loss.
-- [ ] P2 Add Fast, Tank and Boss zombies and escalating waves.
-- [ ] P2 Implement remaining approved weapons and balance.
-- [ ] P2 Add rocks, caves, chests, rivers/lakes, animals and abandoned cabins.
-- [ ] P3 Polish realistic forest visuals, scary zombie art, lighting, sound and accessibility.
-- [ ] P3 Test desktop and iPad, optimize performance, publish via GitHub Pages.
+
+## Current baseline
+Release 4.1 is live according to repository documentation. The existing day/night loop, four zombie types, five weapons, chests, upgrades, campfire/wood/walls, health/food and win/loss form the regression baseline. See [development log](DEVELOPMENT_LOG.md); real-device verification and balance questions remain open.
+
+## Proposed next milestone — 5.0 (3D)
+- [ ] P0 Review and approve updated design documents and proposed 3D engineering approach; resolve any blocking control decisions.
+- [ ] P1 Set up an isolated 3D preview and pinned static dependencies; do not modify the live release.
+- [ ] P1 Create and review player in front/side/back views against [player design](PLAYER_DESIGN.md).
+- [ ] P1 Build idle, walk, run and gathering animations and smooth transitions.
+- [ ] P1 Create low-poly pine forest, grass, rocks, clearing and gatherable tree.
+- [ ] P1 Implement camera following/occlusion, desktop movement and independent mobile joystick/look/action contacts; validate cancel/reset.
+- [ ] P1 Verify preview on desktop and mobile/tablet; collect visual feedback. Designer accepts character and camera before expanding.
+- [ ] P2 Adapt the existing simulation plane, retain deterministic game rules, integrate day/night, fire, wood, walls, loot, health, upgrades and win/loss.
+- [ ] P2 Integrate manual aim/combat and five current weapons, all four zombie types and distinguishable 3D visual/animation states.
+- [ ] P2 Run rule/balance regression, 3D smoke/control tests and crowded-night device checks. No gameplay rebalance without approval.
+- [ ] P3 Obtain designer approval for replacing live release; verify permanent URL, version label/title and rollback.
+
+## Existing approved scope still to complete
+- [ ] Remaining weapons from the twelve-weapon roster.
+- [ ] Caves, rivers/lakes, wild animals and abandoned cabins; retain rocks and chests.
+- [ ] Finalize all unresolved gameplay/balance decisions, including wall usefulness, fuel depletion loss, enemy aggro, boss behavior and loot tuning.
+- [ ] Polish audio, accessibility and night readability; validate performance on actual iPad/iPhone and desktop.

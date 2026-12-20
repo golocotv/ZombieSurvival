@@ -1,6 +1,6 @@
 # Test plan
 Automated rule and balance tests run with `npm test` (see `tests/`). `tests/render.test.js` draws many game situations on a fake canvas and catches drawing errors, but it cannot judge how the game looks. Device and browser checks below are still manual.
-## Acceptance checks
+## Legacy 4.1 and full survival integration acceptance checks
 - Desktop and iPad: movement, manual aiming, attack, responsive layout and no accidental page scrolling during play.
 - Forest: camera explores large map; each approved environment feature appears and behaves according to finalized rules.
 - Day: axe gathers wood; wood fuels campfire; walls can be built and repaired.
@@ -11,3 +11,20 @@ Automated rule and balance tests run with `npm test` (see `tests/`). `tests/rend
 - Regression: restart resets game, no duplicate spawns, no stuck controls, no uncaught browser errors.
 - Deployment: verify public GitHub Pages URL and assets on real iPad and desktop; report actual results, not assumed passes.
 - Graphics: on a real iPad, check the game stays smooth on a crowded night (night 10), the HUD is readable and does not cover the action, and zombies are easy to tell apart.
+
+## 3D preview acceptance (required before integrating survival mechanics)
+| Check | Pass condition |
+|---|---|
+| Human model | Front/side/back review matches every required appearance item in [PLAYER_DESIGN.md](PLAYER_DESIGN.md); natural slim silhouette, long limbs, no cube/block body parts, no face details. |
+| Animation | Idle, walking, running and successful gathering visibly distinct; transitions recover after interruption, no severe sliding or disconnected limbs. |
+| Camera | Starts behind player facing forest; follows turns, maintains character visibility and does not pass through trees/rocks/ground in representative cases. |
+| Forest | Angular pines, grass, faceted rocks, open clearing; valid navigation and gathering interaction; no unreasonable clipping or blocked paths. |
+| Controls | Desktop keyboard + camera; iPad/iPhone joystick + look + action; simultaneous contacts independent. Diagonal input normalized and movement frame-rate independent. |
+| Stuck control regression | Release outside joystick; cancel touch; add/remove second finger; rotate device, switch app, pause/resume, restart and blur while moving. Movement stops when input is no longer active; no scrolling in game-control area. |
+| Performance | Proposed 30 fps sustained on representative mobile device and 60 fps desktop target; report measured figures, device/browser, render settings and worst slowdowns. |
+| Browser resilience | No uncaught errors, restart without duplicate events/resources, sensible message if 3D unsupported; legacy release remains available. |
+
+Automate coordinate transforms, input reset, animation state transitions and deterministic gather/collision rules where practical. Add real WebGL browser smoke tests where infrastructure permits; existing fake 2D canvas tests are not proof of 3D correctness. Keep existing `npm test` passing; no rule or balance test changes without designer approval.
+
+## Release gate for full 3D conversion
+All preview checks plus legacy survival acceptance and regression checks above. Confirm visual/readability in daytime and crowded night 10, manual aiming and each current weapon, all enemy types, campfire/wall behavior, resources and end states. Check actual Safari/iPad/iPhone and desktop browser; state explicitly if a device cannot be tested. Verify unchanged permanent GitHub Pages URL, updated version and title, asset loading and rollback readiness only when release is approved. No 3D tests have been executed during documentation planning.

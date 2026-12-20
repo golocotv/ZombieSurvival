@@ -7,3 +7,6 @@ Scary-looking zombies; four types: Normal, Fast, Tank and Boss. Waves increase i
 - Tank: slow, high durability.
 - Boss: exceptional durability and distinct attack telegraph.
 Use unsettling silhouettes, ragged clothing and eerie movement without graphic gore. Zombies seek the campfire and attack obstructing walls. Exact health, speed, damage, spawn schedules, boss abilities and drop probabilities are TBD. Keep enemy types visually distinguishable.
+
+## 3D visual migration (proposed)
+Translate current enemy designs into original low-poly articulated human-like silhouettes consistent with [player design](PLAYER_DESIGN.md), using distinct proportions, ragged clothing, restrained colors and readable movement. Normal shambles, Fast is lean and quicker, Tank is broad and heavy, Boss is large and clearly telegraphed. Keep enemies distinct from the blue-shirt player even at night. No blocky cube bodies or graphic gore. Preserve all four enemy roles and existing gameplay rules during the renderer migration; special behaviors remain TBD. Enemy integration follows the player/forest preview.

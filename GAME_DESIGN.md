@@ -1,11 +1,16 @@
 # Campfire Survival — game design
 ## Approved gameplay
-Top-down survival on a large realistic forest map. During daytime chop trees with an axe, collect wood, keep the campfire alive and build or repair defensive walls. At night a weapon spawns near the fire; manually aim and shoot zombies before they breach defenses. Every zombie drops meat, with random ammunition or alternative weapon drops. Successive nights feature larger, stronger waves and better rewards. Win after all scheduled waves. Lose if the campfire is destroyed; whether fuel depletion also causes immediate loss needs confirmation (see GOAL.md).
+Third-person survival on a large low-poly 3D forest map, replacing the legacy top-down perspective. During daytime chop trees with an axe, collect wood, keep the campfire alive and build or repair defensive walls. At night a weapon spawns near the fire; manually aim and shoot zombies before they breach defenses. Every zombie drops meat, with random ammunition or alternative weapon drops. Successive nights feature larger, stronger waves and better rewards. Win after all scheduled waves. Lose if the campfire is destroyed; whether fuel depletion also causes immediate loss needs confirmation (see GOAL.md).
 ## Design references
+- [Player](PLAYER_DESIGN.md): original human-shaped model, blue shirt, dark pants, white shoes, idle/walk/run/gather.
+- [3D technical plan](3D_TECHNICAL_DESIGN.md): proposed camera, controls, architecture, performance and release gates.
 - [Forest](FOREST_DESIGN.md): trees, rocks, caves, chests, rivers/lakes, animals, cabins.
 - [Zombies](ZOMBIE_DESIGN.md): scary Normal, Fast, Tank, Boss.
 - [Weapons](WEAPON_DESIGN.md): all twelve selected weapons, manual shooting.
-## Proposed first release
-One explorable forest, day/night state machine, wood inventory, campfire fuel and health, wall placement/repair, basic combat, loot and win/loss screens. Expand the full roster and environment in subsequent increments; do not silently remove approved features.
+## Existing survival foundation (legacy 4.1)
+The 4.1 release implements an explorable forest, day/night cycles, wood inventory, campfire fuel/health, walls, combat, loot, player health/food, chests, upgrades, four zombie types, five weapons and ten nights. Values are provisional; see config and the development log. Expand the full approved roster and environment in subsequent increments; do not silently remove approved features.
 ## Open decisions
 Wave count, cycle duration, player health and death, meat usage, fire depletion, costs, loot odds, weapon stats, animal behavior, map generation, save system and exact controls. Proposed defaults require approval or explicit labeling as provisional.
+
+## Next milestone: proposed 5.0
+First validate the 3D player and forest, responsive third-person camera, stable movement/run and gathering animation on a separate playable preview. Then migrate the existing survival loop and all implemented functionality before replacing the live game. The preview alone is not a full release. Gameplay tuning, sprint speed/stamina, camera/aim control details and additional mechanics are not approved by this visual specification.
