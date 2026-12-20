@@ -31,3 +31,6 @@ Use smooth transitions and movement-speed-linked animation to minimize sliding. 
 - Player is recognizable from the trailing camera while walking and running, not hidden by normal scenery.
 - All four required states can be triggered using controls; transitions are stable and do not stretch, detach or clip body parts excessively.
 - Actual in-browser review at mobile and desktop sizes, not only model screenshots.
+
+## 5.1 integration
+Retain the original model and four animations. Add equipped-item poses, melee swing and ranged attack animation driven by successful rule actions; no change to appearance or collision. Preserve run/walk, with run at legacy maximum speed and walk at 55% as a provisional input choice.

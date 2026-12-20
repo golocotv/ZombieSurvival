@@ -14,3 +14,6 @@ Wave count, cycle duration, player health and death, meat usage, fire depletion,
 
 ## Next milestone: proposed 5.0
 First validate the 3D player and forest, responsive third-person camera, stable movement/run and gathering animation on a separate playable preview. Then migrate the existing survival loop and all implemented functionality before replacing the live game. The preview alone is not a full release. Gameplay tuning, sprint speed/stamina, camera/aim control details and additional mechanics are not approved by this visual specification.
+
+## 5.1 — 3D survival integration (2026-12-20)
+Designer requested the complete implemented 4.1 game loop in the 3D preview. The 4.1 rules and tuning are the baseline: ten nights, day 45s then 55s, finite campfire fuel and health, tree harvesting, eight build/repair wall sectors, night pistol/ammo pickup, manual combat with Axe, Sword, Pistol, Shotgun and Rifle, Normal/Fast/Tank/Boss waves, openable supply/weapon chests, meat/ammo/weapon loot, healing, three upgrade choices between nights, victory and loss/restart. No new balance values or previously unfinished weapons/environment features are approved by this request. Preserve existing fuel-depletion and player-death loss behavior. The 3D preview remains isolated at /preview-3d/ until real-device approval.

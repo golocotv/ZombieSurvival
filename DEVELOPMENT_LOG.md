@@ -41,3 +41,6 @@ Designer supplied a new low-poly human player brief: tall and slim, natural prop
 
 ## 2026-12-20 — 5.0 isolated 3D prototype 1
 Added `preview-3d/` using bundled Three.js r180 (MIT license). Original faceted human with blue shirt, charcoal pants, angular brown hair, tan skin and white shoes; hierarchical idle/walk/run/gather poses. Seeded forest features instanced pines, grass, rocks, clearing, obstacle collision, tree harvesting, camera follow/orbit and independent touch/keyboard controls, including reset on focus/visibility changes. Character inspection camera included for visual review. No change to root game files or balance. All 18 Node tests passed (13 legacy and 5 new). Local Chromium could not launch because the browser executable is absent; actual WebGL/mobile performance is not yet verified. This is a separate preview, not the complete 5.0 release. Next: visual and device review, then existing survival mechanics integration.
+
+## 2026-12-20 — 5.1 design update
+Designer requested integrating all mechanics already implemented in 4.1 into the 3D preview. Updated gameplay, technical, player, forest, enemy, weapon, backlog and test specifications before implementation. Existing game rules, provisional balance and live 4.1 URL remain the baseline. 5.1 is an isolated survival preview.

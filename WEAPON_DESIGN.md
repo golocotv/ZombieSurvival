@@ -22,3 +22,6 @@ Proposed desktop mouse aiming and click to attack; touch aim direction and separ
 
 ## 3D transition (proposed)
 The initial preview needs only a simple original low-poly axe representation and a readable gathering motion. During survival integration, represent the five currently implemented weapons (Axe, Sword, Pistol, Shotgun and Rifle) in 3D and preserve their existing game-state behavior. The twelve-weapon approved roster remains the target; unfinished weapons stay on the backlog. Attach held items to appropriate hand/rig points. Manual aiming and shooting remain required; evaluate a third-person aim reticle and separate fire control before combat integration. No balance or inventory changes are implied.
+
+## 5.1 integration
+Render the existing five weapons on the player, and the night pistol pickup and loot. Camera heading determines manual attack direction; hold Fire/Space to repeat at existing cooldowns. Render projectiles and melee motion based on successful actions. No aiming assistance or changes to ammo, damage, fire rates, or loot tables. Remaining approved weapons remain future work.

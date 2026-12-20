@@ -11,3 +11,6 @@ Large explorable forest with trees, rocks, caves, hidden treasure chests, rivers
 - Reuse meshes/materials, instance repeated scenery, distance-cull small props and limit lighting costs. See [3D technical design](3D_TECHNICAL_DESIGN.md).
 
 Animal behavior, swimming, map dimensions, respawning and loot tables remain unresolved or provisional. No changes to gameplay tuning are implied.
+
+## 5.1 scene
+The existing rule engine's deterministic map supplies actual trees, rocks and chests. A central stone-ring campfire uses animated low-poly flames; eight visible palisade sectors align with rule collision arcs. Fuel and wall/fire health are shown on HUD; depleted trees leave stumps. Chest state and loot are visible and synchronized to gameplay. Dusk transitions into a cool readable night. Unimplemented caves, water, animals and cabins remain deferred.

@@ -28,3 +28,8 @@ Automate coordinate transforms, input reset, animation state transitions and det
 
 ## Release gate for full 3D conversion
 All preview checks plus legacy survival acceptance and regression checks above. Confirm visual/readability in daytime and crowded night 10, manual aiming and each current weapon, all enemy types, campfire/wall behavior, resources and end states. Check actual Safari/iPad/iPhone and desktop browser; state explicitly if a device cannot be tested. Verify unchanged permanent GitHub Pages URL, updated version and title, asset loading and rollback readiness only when release is approved. No 3D tests have been executed during documentation planning.
+
+## 5.1 survival preview checks
+- Coordinate adapter round-trip and manual aim alignment; no duplicated rule state. Check every 4.1 mechanic is reachable from desktop and touch.
+- Scene state: fuel/health, wall sectors, depleted trees, chests, night pistol, all five held weapon visuals, each zombie type, projectile and loot removal; deterministic restart without extra meshes.
+- Validate start, timed night, pickup, fighting, loot, upgrade selection, victory and each legacy loss reason with rules; verify HUD and overlay sync. Separate automated simulation results from actual WebGL and physical device results.

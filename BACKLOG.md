@@ -21,3 +21,6 @@ Release 4.1 is live according to repository documentation. The existing day/nigh
 - [ ] Caves, rivers/lakes, wild animals and abandoned cabins; retain rocks and chests.
 - [ ] Finalize all unresolved gameplay/balance decisions, including wall usefulness, fuel depletion loss, enemy aggro, boss behavior and loot tuning.
 - [ ] Polish audio, accessibility and night readability; validate performance on actual iPad/iPhone and desktop.
+
+## 5.1 work authorization
+Designer approved moving forward from the initial 3D preview to survival integration. Implement P2 now; visual review, actual device tests and release replacement approval remain outstanding. Original 4.1 stays live, 5.1 updates the isolated same preview URL. Do not expand unfinished 12-weapon roster or additional terrain scope in this migration.
