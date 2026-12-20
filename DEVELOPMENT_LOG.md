@@ -44,3 +44,6 @@ Added `preview-3d/` using bundled Three.js r180 (MIT license). Original faceted 
 
 ## 2026-12-20 — 5.1 design update
 Designer requested integrating all mechanics already implemented in 4.1 into the 3D preview. Updated gameplay, technical, player, forest, enemy, weapon, backlog and test specifications before implementation. Existing game rules, provisional balance and live 4.1 URL remain the baseline. 5.1 is an isolated survival preview.
+
+## 2026-12-20 — 5.1 3D survival preview implementation
+Integrated the exact legacy rules engine through a 48-units-per-meter adapter. Real seeded tree/rock/chest positions; 3D campfire, fuel light, eight wall sectors, collectible pistol, chests, loot, shots, all four enemy types, all five current weapons and animations. Day/night HUD, manual heading aim, all actions, start/restart, upgrades and loss/win states. Run retains full legacy speed; walk uses provisional 55%. All 22 Node tests passed (including four new adapter/action/scene/control tests and all legacy checks). No 4.1 engine or root page changes. Browser WebGL rendering and physical-device FPS/visual verification are not established by these tests.

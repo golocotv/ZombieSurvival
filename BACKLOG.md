@@ -5,14 +5,14 @@ Release 4.1 is live according to repository documentation. The existing day/nigh
 
 ## Proposed next milestone — 5.0 (3D)
 - [ ] P0 Review and approve updated design documents and proposed 3D engineering approach; resolve any blocking control decisions.
-- [ ] P1 Set up an isolated 3D preview and pinned static dependencies; do not modify the live release.
+- [x] P1 Set up an isolated 3D preview and pinned static dependencies; do not modify the live release.
 - [ ] P1 Create and review player in front/side/back views against [player design](PLAYER_DESIGN.md).
-- [ ] P1 Build idle, walk, run and gathering animations and smooth transitions.
-- [ ] P1 Create low-poly pine forest, grass, rocks, clearing and gatherable tree.
+- [x] P1 Build idle, walk, run and gathering animations and smooth transitions.
+- [x] P1 Create low-poly pine forest, grass, rocks, clearing and gatherable tree.
 - [ ] P1 Implement camera following/occlusion, desktop movement and independent mobile joystick/look/action contacts; validate cancel/reset.
 - [ ] P1 Verify preview on desktop and mobile/tablet; collect visual feedback. Designer accepts character and camera before expanding.
-- [ ] P2 Adapt the existing simulation plane, retain deterministic game rules, integrate day/night, fire, wood, walls, loot, health, upgrades and win/loss.
-- [ ] P2 Integrate manual aim/combat and five current weapons, all four zombie types and distinguishable 3D visual/animation states.
+- [x] P2 Adapt the existing simulation plane, retain deterministic game rules, integrate day/night, fire, wood, walls, loot, health, upgrades and win/loss.
+- [x] P2 Integrate manual aim/combat and five current weapons, all four zombie types and distinguishable 3D visual/animation states.
 - [ ] P2 Run rule/balance regression, 3D smoke/control tests and crowded-night device checks. No gameplay rebalance without approval.
 - [ ] P3 Obtain designer approval for replacing live release; verify permanent URL, version label/title and rollback.
 
@@ -24,3 +24,5 @@ Release 4.1 is live according to repository documentation. The existing day/nigh
 
 ## 5.1 work authorization
 Designer approved moving forward from the initial 3D preview to survival integration. Implement P2 now; visual review, actual device tests and release replacement approval remain outstanding. Original 4.1 stays live, 5.1 updates the isolated same preview URL. Do not expand unfinished 12-weapon roster or additional terrain scope in this migration.
+
+5.1 integration implemented; automated state, geometry and legacy regression checks passed. Browser/physical-device validation, visual acceptance and live URL replacement are not checked off.
