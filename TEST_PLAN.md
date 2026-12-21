@@ -38,3 +38,8 @@ All preview checks plus legacy survival acceptance and regression checks above. 
 - On physical iPhone/iPad: tap controls and HUD repeatedly, double tap, long press, pinch and move two fingers together; no native page zoom, selection highlights, copy/search menu or accidental scrolling. Controls remain usable, including move + look + attack, utility taps, upgrade selection, pause, restart and links.
 - Verify page zoom remains at the initial scale during gameplay; orientation changes resize the canvas without stuck gestures. Camera distance may still adjust for obstruction or inspection, but changes should be smooth rather than abrupt.
 - Automated: assert gesture guard cancels native selection/context menu/double-click/gesture events with non-passive listeners; cancels only multi-touch moves, does not cancel normal single touches or button clicks; verify independent pointer ID release; camera smoothing finite and monotonic; rules identical; verify prior version files unchanged and all permanent paths present.
+
+## 5.3 touch regression
+- Move and hold an action; release either finger first. Only its control stops. Release outside, simulate touchcancel, and omit the joystick from an active TouchList; it must return to center. Blur, rotation, pause and restart also clear input.
+- Long-press button lettering and drag off a tap-action button; no text selection or stray tap. A clean short tap fires once; keyboard activation and accessible button names remain.
+- Confirm on physical iPhone Chrome first, then Safari. Synthetic touch and desktop browser tests do not replace either.

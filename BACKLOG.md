@@ -32,3 +32,8 @@ Designer approved moving forward from the initial 3D preview to survival integra
 - [x] Smooth camera distance transitions; no new gameplay scope.
 - [x] Create a dedicated immutable version folder and link, retain 5.1 and 4.1.
 - [ ] Verify physical iPhone/iPad Safari gesture behavior and crowded-night FPS (pending device access).
+
+## 5.3 iPhone control recovery
+- [x] Specify native touch tracking and drawn button lettering after 5.2 iPhone Chrome feedback.
+- [ ] Run touch regression and publish a separate immutable preview.
+- [ ] Playtest on physical iPhone Chrome and Safari.
