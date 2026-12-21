@@ -53,3 +53,8 @@ Designer reports accidental mobile page zoom and selection/search/copy callouts.
 
 ## 5.2 implementation
 Created self-contained /v5.2/ snapshot (including exact engine/rules and pinned Three.js). Non-selectable game surface, disabled browser callout/drag/native pinch and double-tap defaults via viewport/CSS and scoped non-passive gesture handling, independent touch contacts retained. Camera obstacle distances ease in both directions. All 26 automated tests passed, including four new tests covering gesture cancellation, unchanged normal taps, distance smoothing, input release, version UI and unchanged rule bytes. Physical iPhone/iPad Safari gestures and FPS remain unverified. 4.1 and 5.1 files unchanged.
+
+## 5.3 — iPhone control recovery (2026-12-21)
+- Report: physical Chrome on iPhone still selected button lettering and occasionally held movement in 5.2; Safari was not used.
+- Use capture-phase native touch contacts reconciled against the active TouchList, separately from mouse/pen. Scope default cancellation to the game; preserve tap, keyboard and existing lifecycle resets. Paint labels into canvases inside accessible controls.
+- All 32 Node tests pass, including movement release while another touch remains, missing touch, reset/cancel, button activation and non-text labels. Rules and existing release folders are unchanged. Physical iPhone Chrome and Safari retests are pending.

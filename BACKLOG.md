@@ -35,5 +35,5 @@ Designer approved moving forward from the initial 3D preview to survival integra
 
 ## 5.3 iPhone control recovery
 - [x] Specify native touch tracking and drawn button lettering after 5.2 iPhone Chrome feedback.
-- [ ] Run touch regression and publish a separate immutable preview.
+- [x] Run automated touch regression and prepare separate immutable preview.
 - [ ] Playtest on physical iPhone Chrome and Safari.

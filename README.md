@@ -26,3 +26,5 @@ Each published version remains available at its own URL. Do not overwrite older 
 - [AGENTS.md](AGENTS.md) — development guidance
 
 Run existing automated tests with `npm test` (Node 18+). The 3D preview must be reviewed and tested before replacing the current game.
+
+- [5.3 iPhone controls preview](https://golocotv.github.io/ZombieSurvival/v5.3/) — reworked touch tracking and drawn button labels. [5.2](https://golocotv.github.io/ZombieSurvival/v5.2/), [5.1](https://golocotv.github.io/ZombieSurvival/preview-3d/) and [4.1](https://golocotv.github.io/ZombieSurvival/) remain at their existing URLs.
