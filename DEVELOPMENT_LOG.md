@@ -47,3 +47,6 @@ Designer requested integrating all mechanics already implemented in 4.1 into the
 
 ## 2026-12-20 — 5.1 3D survival preview implementation
 Integrated the exact legacy rules engine through a 48-units-per-meter adapter. Real seeded tree/rock/chest positions; 3D campfire, fuel light, eight wall sectors, collectible pistol, chests, loot, shots, all four enemy types, all five current weapons and animations. Day/night HUD, manual heading aim, all actions, start/restart, upgrades and loss/win states. Run retains full legacy speed; walk uses provisional 55%. All 22 Node tests passed (including four new adapter/action/scene/control tests and all legacy checks). No 4.1 engine or root page changes. Browser WebGL rendering and physical-device FPS/visual verification are not established by these tests.
+
+## 5.2 design update
+Designer reports accidental mobile page zoom and selection/search/copy callouts. Approved only targeted native interaction prevention, smoother camera distance transitions, and permanent version URLs. 5.2 will live at /v5.2/; 5.1 at /preview-3d/ and 4.1 at / remain unchanged. Update specs before code; no new gameplay scope.

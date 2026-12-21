@@ -2,7 +2,7 @@
 Read GOAL.md, GAME_DESIGN.md, PLAYER_DESIGN.md, FOREST_DESIGN.md, ZOMBIE_DESIGN.md, WEAPON_DESIGN.md, 3D_TECHNICAL_DESIGN.md, BACKLOG.md and TEST_PLAN.md before coding. Treat approved design as requirements; label assumptions and seek approval for material changes. Maintain DEVELOPMENT_LOG.md for each iteration. Use static browser-compatible code for GitHub Pages; support iPad/iPhone touch and desktop keyboard/mouse. Keep public repository free of personal data, secrets and unlicensed assets. Use original or appropriately licensed visuals/audio. Prefer modular code, deterministic tests where practical, accessible controls and clear game state. Test changes before release; report failures and untested devices honestly.
 
 ## Release convention
-Always publish at https://golocotv.github.io/ZombieSurvival/ without version query parameters. Current release is 4.1. Update the visible persistent on-screen version label and HTML title for every release; keep the public URL unchanged.
+The root https://golocotv.github.io/ZombieSurvival/ remains the 4.1 release. Designer requested persistent per-version links: keep the existing /preview-3d/ link frozen at 5.1; publish 5.2 at /v5.2/ and future releases in new /vX.Y/ folders without replacing old versions. Include each version’s rules, assets and dependencies in its own folder (or use explicitly immutable vendored assets); keep the visible version label and HTML title aligned. List links in README.md. No redirects or deletion of old versions.
 
 ## Code layout and tests
 Legacy 4.1 implementation is in place; next 3D milestone is in design/documentation phase. `index.html` loads `js/main.js` as an ES module.

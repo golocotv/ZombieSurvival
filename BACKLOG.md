@@ -26,3 +26,9 @@ Release 4.1 is live according to repository documentation. The existing day/nigh
 Designer approved moving forward from the initial 3D preview to survival integration. Implement P2 now; visual review, actual device tests and release replacement approval remain outstanding. Original 4.1 stays live, 5.1 updates the isolated same preview URL. Do not expand unfinished 12-weapon roster or additional terrain scope in this migration.
 
 5.1 integration implemented; automated state, geometry and legacy regression checks passed. Browser/physical-device validation, visual acceptance and live URL replacement are not checked off.
+
+## 5.2 targeted mobile bug fix
+- [ ] Prevent native mobile browser zoom and text/callout selection in gameplay, maintain multi-touch input.
+- [ ] Smooth camera distance transitions; no new gameplay scope.
+- [ ] Create a dedicated immutable version folder and link, retain 5.1 and 4.1.
+- [ ] Verify physical iPhone/iPad Safari gesture behavior and crowded-night FPS (pending device access).

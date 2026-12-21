@@ -33,3 +33,8 @@ All preview checks plus legacy survival acceptance and regression checks above. 
 - Coordinate adapter round-trip and manual aim alignment; no duplicated rule state. Check every 4.1 mechanic is reachable from desktop and touch.
 - Scene state: fuel/health, wall sectors, depleted trees, chests, night pistol, all five held weapon visuals, each zombie type, projectile and loot removal; deterministic restart without extra meshes.
 - Validate start, timed night, pickup, fighting, loot, upgrade selection, victory and each legacy loss reason with rules; verify HUD and overlay sync. Separate automated simulation results from actual WebGL and physical device results.
+
+## 5.2 mobile gesture regression
+- On physical iPhone/iPad: tap controls and HUD repeatedly, double tap, long press, pinch and move two fingers together; no native page zoom, selection highlights, copy/search menu or accidental scrolling. Controls remain usable, including move + look + attack, utility taps, upgrade selection, pause, restart and links.
+- Verify page zoom remains at the initial scale during gameplay; orientation changes resize the canvas without stuck gestures. Camera distance may still adjust for obstruction or inspection, but changes should be smooth rather than abrupt.
+- Automated: assert gesture guard cancels native selection/context menu/double-click/gesture events with non-passive listeners; cancels only multi-touch moves, does not cancel normal single touches or button clicks; verify independent pointer ID release; camera smoothing finite and monotonic; rules identical; verify prior version files unchanged and all permanent paths present.
