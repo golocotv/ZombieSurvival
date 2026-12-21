@@ -50,3 +50,6 @@ Integrated the exact legacy rules engine through a 48-units-per-meter adapter. R
 
 ## 5.2 design update
 Designer reports accidental mobile page zoom and selection/search/copy callouts. Approved only targeted native interaction prevention, smoother camera distance transitions, and permanent version URLs. 5.2 will live at /v5.2/; 5.1 at /preview-3d/ and 4.1 at / remain unchanged. Update specs before code; no new gameplay scope.
+
+## 5.2 implementation
+Created self-contained /v5.2/ snapshot (including exact engine/rules and pinned Three.js). Non-selectable game surface, disabled browser callout/drag/native pinch and double-tap defaults via viewport/CSS and scoped non-passive gesture handling, independent touch contacts retained. Camera obstacle distances ease in both directions. All 26 automated tests passed, including four new tests covering gesture cancellation, unchanged normal taps, distance smoothing, input release, version UI and unchanged rule bytes. Physical iPhone/iPad Safari gestures and FPS remain unverified. 4.1 and 5.1 files unchanged.

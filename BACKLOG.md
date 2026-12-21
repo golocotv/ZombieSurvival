@@ -28,7 +28,7 @@ Designer approved moving forward from the initial 3D preview to survival integra
 5.1 integration implemented; automated state, geometry and legacy regression checks passed. Browser/physical-device validation, visual acceptance and live URL replacement are not checked off.
 
 ## 5.2 targeted mobile bug fix
-- [ ] Prevent native mobile browser zoom and text/callout selection in gameplay, maintain multi-touch input.
-- [ ] Smooth camera distance transitions; no new gameplay scope.
-- [ ] Create a dedicated immutable version folder and link, retain 5.1 and 4.1.
+- [x] Prevent native mobile browser zoom and text/callout selection in gameplay, maintain multi-touch input.
+- [x] Smooth camera distance transitions; no new gameplay scope.
+- [x] Create a dedicated immutable version folder and link, retain 5.1 and 4.1.
 - [ ] Verify physical iPhone/iPad Safari gesture behavior and crowded-night FPS (pending device access).
