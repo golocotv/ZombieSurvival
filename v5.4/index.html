@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover"><meta name="theme-color" content="#17231d"><title>Zombie Survival — 5.4 3D Edition</title><script src="gesture-guard.js"></script><link rel="stylesheet" href="style.css"></head>
+<body><main id="game" aria-label="Zombie Survival 3D game">
+<canvas id="scene" aria-label="3D forest survival"></canvas>
+<header class="top"><div class="brand"><small>ZOMBIE SURVIVAL</small><strong id="phase">Day 1 / 10</strong><span id="timer">45s until dark</span><span class="version">5.4 · 3D EDITION</span></div>
+<div class="meters"><div><label>Fuel <b id="fuelValue">100%</b></label><div class="track"><i id="fuelBar"></i></div></div><div><label>Campfire <b id="fireValue">100%</b></label><div class="track"><i id="fireBar"></i></div></div><div><label>Health <b id="hpValue">100/100</b></label><div class="track"><i id="hpBar"></i></div></div></div></header>
+<div class="inventory"><span>WOOD <b id="wood">8</b></span><span>AMMO <b id="ammo">0</b></span><span>FOOD <b id="food">0</b></span><span>WEAPON <b id="weapon">Axe</b></span></div>
+<div id="notice" role="status" aria-live="polite"></div>
+<div id="reticle" hidden aria-hidden="true">⊕</div>
+<div class="hint" id="hint"><span id="state">DAY</span><span id="prompt">Gather wood and defend the fire</span></div>
+<div id="pad" role="group" aria-label="Movement joystick"><div class="pad-ring"></div><div id="stick"></div></div>
+<div class="actions"><div class="utility">
+<button id="gather" data-action="chop">Chop <small>E</small></button><button id="fuel" data-action="fuel">Fuel <small>F</small></button><button id="wall" data-action="build">Wall <small>B</small></button><button id="pickup" data-action="pickup">Pickup <small>G</small></button><button id="chest" data-action="chest">Chest <small>C</small></button><button id="switch" data-action="weapon">Switch <small>Q</small></button><button id="heal" data-action="heal">Heal <small>H</small></button></div><div class="primary"><button id="run" aria-label="Hold to run">RUN</button><button id="fire" aria-label="Hold to attack">ATTACK</button></div></div>
+<div class="bottom"><span class="desktop">WASD · drag to aim · Shift run · Space attack</span><span class="mobile">Joystick · drag to aim</span><button id="inspect">Character</button><button id="reset">Restart</button><a href="../v5.3/">5.3</a><a href="../v5.2/">5.2</a><a href="../preview-3d/">5.1</a><a href="../v4.1/">4.1</a></div>
+<section id="overlay" aria-modal="true" role="dialog"><div class="panel"><small> ZOMBIE SURVIVAL · 5.4 </small><h1 id="title">Protect the campfire</h1><p id="message">Gather wood and build walls by day. Aim manually and fight the zombies each night. Survive ten nights.</p><div id="upgrades"></div><button id="start">Start survival</button><p class="keys">Drag the forest to look and aim. Use Attack at night.</p></div></section>
+<section id="error" hidden><h1>3D preview unavailable</h1><p>This browser could not start WebGL. Try a recent Safari or Chrome browser.</p><a href="../v4.1/">Return to Zombie Survival 4.1</a></section>
+</main><script type="module" src="main.js"></script></body></html>

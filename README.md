@@ -6,11 +6,14 @@ A browser-based survival game: gather supplies by day, protect the campfire and 
 
 | Version | Link |
 |---|---|
+| Latest (5.4) | [Play Zombie Survival](https://golocotv.github.io/ZombieSurvival/) |
+| 5.4 | [3D mobile stability release](https://golocotv.github.io/ZombieSurvival/v5.4/) |
+| 5.3 | [iPhone controls preview](https://golocotv.github.io/ZombieSurvival/v5.3/) |
 | 5.2 | [Mobile control fix / 3D survival](https://golocotv.github.io/ZombieSurvival/v5.2/) |
 | 5.1 | [Original 3D survival](https://golocotv.github.io/ZombieSurvival/preview-3d/) |
-| 4.1 | [Original top-down game](https://golocotv.github.io/ZombieSurvival/) |
+| 4.1 | [Original top-down game archive](https://golocotv.github.io/ZombieSurvival/v4.1/) |
 
-Each published version remains available at its own URL. Do not overwrite older versions. Version 5.2 addresses native mobile zoom, selection and callouts; gameplay rules are unchanged.
+The root always serves the latest approved build; fixed-version paths preserve prior gameplay. Version 5.4 targets browser zoom, native selection and uncontrolled 3D camera zoom, with unchanged survival rules.
 
 ## Design documents
 - [GOAL.md](GOAL.md) — vision and requirements
@@ -25,6 +28,4 @@ Each published version remains available at its own URL. Do not overwrite older 
 - [DEVELOPMENT_LOG.md](DEVELOPMENT_LOG.md) — release history
 - [AGENTS.md](AGENTS.md) — development guidance
 
-Run existing automated tests with `npm test` (Node 18+). The 3D preview must be reviewed and tested before replacing the current game.
-
-- [5.3 iPhone controls preview](https://golocotv.github.io/ZombieSurvival/v5.3/) — reworked touch tracking and drawn button labels. [5.2](https://golocotv.github.io/ZombieSurvival/v5.2/), [5.1](https://golocotv.github.io/ZombieSurvival/preview-3d/) and [4.1](https://golocotv.github.io/ZombieSurvival/) remain at their existing URLs.
+Run existing automated tests with `npm test` (Node 18+). Test each release before publishing; real iPhone/iPad testing is tracked separately.

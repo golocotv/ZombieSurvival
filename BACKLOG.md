@@ -37,3 +37,10 @@ Designer approved moving forward from the initial 3D preview to survival integra
 - [x] Specify native touch tracking and drawn button lettering after 5.2 iPhone Chrome feedback.
 - [x] Run automated touch regression and prepare separate immutable preview.
 - [ ] Playtest on physical iPhone Chrome and Safari.
+
+## 5.4 iPhone/iPad release
+- [x] Full-page native gesture protection and non-selectable controls, including links; visual viewport recovery.
+- [x] Stable gameplay camera framing with reversible occluder hiding.
+- [x] Preserve legacy 4.1 in /v4.1/ and fixed 3D snapshots; promote 5.4 to root.
+- [x] Automated regression checks: 38 tests passed.
+- [ ] Browser smoke checks: local Chromium executable unavailable; physical iPhone/iPad Safari and Chrome retests remain open.

@@ -34,3 +34,6 @@ Review the updated 3D design, agent instructions, backlog and test plan before i
 
 ## Next visual milestone
 The designer requires a human-shaped low-poly player (blue T-shirt, charcoal pants, white shoes, brown hair, tan skin, faceless polygonal head), idle/walk/run/gather animations, a trailing third-person camera, and a lightweight low-poly forest with angular pine trees, rocks, grass and clearings. See [player design](PLAYER_DESIGN.md), [forest design](FOREST_DESIGN.md) and [3D transition plan](3D_TECHNICAL_DESIGN.md). The survival loop and previous approved scope remain intact. This is a new visual direction, not a change to the live release.
+
+## 5.4 release direction
+Designer approves promotion of the fixed 3D game to the original root link. Preserve the legacy top-down game in /v4.1/ and all previous 3D version links. Prevent accidental browser gestures and camera zoom on iPhone/iPad without changing survival mechanics.

@@ -43,3 +43,8 @@ All preview checks plus legacy survival acceptance and regression checks above. 
 - Move and hold an action; release either finger first. Only its control stops. Release outside, simulate touchcancel, and omit the joystick from an active TouchList; it must return to center. Blur, rotation, pause and restart also clear input.
 - Long-press button lettering and drag off a tap-action button; no text selection or stray tap. A clean short tap fires once; keyboard activation and accessible button names remain.
 - Confirm on physical iPhone Chrome first, then Safari. Synthetic touch and desktop browser tests do not replace either.
+
+## 5.4 release regression
+- Real iPhone/iPad Safari and Chrome: tap/double tap, hold, drag, pinch across HUD, controls, navigation, disabled buttons, overlay and forest. Play while holding joystick and attack/look. No browser zoom, selection, copy/search or scroll, no stuck contacts. Test portrait/landscape, app switching and restart; verify forced viewport magnification still leaves game fitted.
+- In-game camera: traverse trees and rocks; the camera should not rush into the player. Occluding scenery returns after leaving; harvested trees stay removed and obstacles still collide. Character inspection alone intentionally adjusts distance.
+- Automated: full-page gesture cancellation, short link taps, independent contacts and cancellation, viewport fitting math, stable follow camera/occlusion geometry, exact legacy rule bytes and root/fixed snapshot paths. Browser smoke tests check root load, canvas sizing, control clicks and touch behavior at mobile viewport sizes; distinguish emulation from physical devices.
