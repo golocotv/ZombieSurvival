@@ -52,9 +52,9 @@ test('hidden forest instances reappear, but harvested trees stay harvested',()=>
   world.hideOccluders({x:0,z:0},{x:5,z:0});trunk.getMatrixAt(0,m);assert(m.elements[13]<-10);assert.equal(tree.hits,0);
   world.dispose();
 });
-test('root and fixed version use 5.4, the archived 4.1 and isolated legacy rules remain',()=>{
+test('fixed 5.4 remains linked and its archived legacy rules remain',()=>{
   const root=read('index.html'),version=read('v5.4/index.html');
-  assert.match(root,/5\.4 · 3D EDITION/);assert.match(root,/src="v5\.4\/main\.js"/);assert.match(root,/src="v5\.4\/gesture-guard\.js"/);
+  assert.match(root,/href="v5\.4\/"/);assert.match(version,/src="main\.js"/);assert.match(version,/src="gesture-guard\.js"/);
   assert.match(version,/5\.4 · 3D EDITION/);assert.match(read('v4.1/index.html'),/Version 4\.1/);
   for(const name of ['game.js','rng.js','config.js']){assert.equal(read('v5.4/rules/'+name),read('v5.3/rules/'+name));assert.equal(read('v4.1/js/'+name),read('js/'+name));}
 });

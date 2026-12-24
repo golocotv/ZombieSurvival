@@ -1,7 +1,7 @@
-# 3D transition — proposed technical plan
+# 3D transition — technical plan and release history
 
 ## Scope and status
-Working release name: **5.0 — 3D Edition** (proposed because the existing release is 4.1). This is a planning document, not a release. The designer's low-poly player, forest, third-person camera and four animation states are requirements; the engineering details below are proposals to validate before coding.
+The initial 5.0 proposal is recorded for historical context. The current build is 5.5, with the promoted 3D edition at the root and 4.1 separately archived. The designer's low-poly player, forest, third-person camera and four animation states are requirements; the engineering details below are proposals to validate before coding.
 
 ## Architecture
 - Preferred candidate: Three.js/WebGL, subject to validating browser compatibility and dependency packaging before implementation. Use a pinned and reproducible dependency, served with the static build on GitHub Pages; no server, API keys or paid services.
@@ -44,3 +44,6 @@ The physical Chrome test of 5.2 still showed stuck movement and native selection
 
 ## 5.4 — Mobile stability and latest release
 Designer reports that iPhone/iPad still zooms unexpectedly and native selection persists. Guard the entire dedicated game page before WebGL loads: cancel touch defaults (including HUD/links and multi-touch), Safari gesture events, selection, callouts and browser double-tap; paint button/navigation lettering while retaining accessible labels and explicit tap activation, mouse and keyboard support. Fit the game to the visual viewport, including an inverse-scale recovery if a browser forces native magnification. No gameplay balance changes. Keep the play camera at the intended follow distance, with smooth intentional Character inspection; temporarily hide only forest instances intersecting the view corridor rather than pulling the camera against the player. Restore them when clear; never change collision, gameplay state or depleted trees. Reset inputs on lifecycle changes. Publish 5.4 at a fixed snapshot and the original root; archive 4.1 separately and retain all previous 3D builds. Physical-device verification is still required.
+
+## 5.5 horizontal aim and combat presentation
+Positive horizontal look delta increases heading (right turn), negative decreases it; vertical sensitivity and joystick mapping are unchanged. Use the same heading for projected reticle, player weapon stance and rules attack. Only accepted ranged attacks start timed cosmetic recoil/flash; projectile views retain authoritative rule trajectories. Track zombie views by object identity and previous HP; on actual death retire the actor into a bounded-time visual fall/grounded pose, then release its mesh to the pool. Corpse presentation never changes wave count, hitboxes, drop position or rewards. Live loot uses exact rule flags and positions, with distinct meat, ammo/rare weapon shapes and bright floor markers. Unopened chests have a gold marker. Keep all 5.4 gesture/camera fixes. Publish a self-contained 5.5 snapshot and promote root while retaining earlier releases.

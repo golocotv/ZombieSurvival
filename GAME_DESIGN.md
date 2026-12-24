@@ -12,8 +12,11 @@ The 4.1 release implements an explorable forest, day/night cycles, wood inventor
 ## Open decisions
 Wave count, cycle duration, player health and death, meat usage, fire depletion, costs, loot odds, weapon stats, animal behavior, map generation, save system and exact controls. Proposed defaults require approval or explicit labeling as provisional.
 
-## Next milestone: proposed 5.0
+## Historical milestone: proposed 5.0
 First validate the 3D player and forest, responsive third-person camera, stable movement/run and gathering animation on a separate playable preview. Then migrate the existing survival loop and all implemented functionality before replacing the live game. The preview alone is not a full release. Gameplay tuning, sprint speed/stamina, camera/aim control details and additional mechanics are not approved by this visual specification.
 
 ## 5.1 — 3D survival integration (2026-12-20)
 Designer requested the complete implemented 4.1 game loop in the 3D preview. The 4.1 rules and tuning are the baseline: ten nights, day 45s then 55s, finite campfire fuel and health, tree harvesting, eight build/repair wall sectors, night pistol/ammo pickup, manual combat with Axe, Sword, Pistol, Shotgun and Rifle, Normal/Fast/Tank/Boss waves, openable supply/weapon chests, meat/ammo/weapon loot, healing, three upgrade choices between nights, victory and loss/restart. No new balance values or previously unfinished weapons/environment features are approved by this request. Preserve existing fuel-depletion and player-death loss behavior. The 3D preview remains isolated at /preview-3d/ until real-device approval.
+
+## 5.5 — Combat readability and corrected aim
+Designer reports rightward thumb drag currently turns the view/gun the wrong way. Right drag must turn camera and manual aim right, left drag left; vertical look and camera-relative movement stay unchanged. Improve visible gun handling and non-gory zombie deaths; every defeated zombie leaves an automatically collectible meat drop, independently 30% chance of ammo (5 rounds) and 5% chance of a random existing weapon. Forest treasure chests remain discoverable (75% chance of a new available weapon with 6 ammo, or supplies: 6 wood, 6 ammo, 2 food). These are existing provisional game values; no new currency, drop odds or gameplay balance changes are authorized.

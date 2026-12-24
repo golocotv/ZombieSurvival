@@ -30,9 +30,9 @@ Build a third-person, low-poly 3D survival game where the player balances daytim
 Final values for wave count, day/night duration, fire fuel consumption, wall costs and durability, player health, meat usage, ammunition rules, loot probabilities and exact control layout remain provisional or open. The approved weapon roster is documented in WEAPON_DESIGN.md. Do not treat provisional values as approved design decisions.
 
 ## Development approach
-Review the updated 3D design, agent instructions, backlog and test plan before implementing the isolated 3D preview. Keep release 4.1 playable until the 3D replacement is tested and approved. The game designer approves material gameplay changes.
+Review the updated 3D design, agent instructions, backlog and test plan before implementing each release. Keep archived release 4.1 and previous 3D releases playable. The game designer approves material gameplay changes.
 
-## Next visual milestone
+## Original 3D visual milestone
 The designer requires a human-shaped low-poly player (blue T-shirt, charcoal pants, white shoes, brown hair, tan skin, faceless polygonal head), idle/walk/run/gather animations, a trailing third-person camera, and a lightweight low-poly forest with angular pine trees, rocks, grass and clearings. See [player design](PLAYER_DESIGN.md), [forest design](FOREST_DESIGN.md) and [3D transition plan](3D_TECHNICAL_DESIGN.md). The survival loop and previous approved scope remain intact. This is a new visual direction, not a change to the live release.
 
 ## 5.4 release direction

@@ -25,3 +25,6 @@ The initial preview needs only a simple original low-poly axe representation and
 
 ## 5.1 integration
 Render the existing five weapons on the player, and the night pistol pickup and loot. Camera heading determines manual attack direction; hold Fire/Space to repeat at existing cooldowns. Render projectiles and melee motion based on successful actions. No aiming assistance or changes to ammo, damage, fire rates, or loot tables. Remaining approved weapons remain future work.
+
+## 5.5 firearm handling polish
+Reverse horizontal look/aim for natural right/left thumb motion. At night, ranged weapons face the manual aim heading and are held ready even while walking; successful shots show a brief muzzle flash and recoil plus luminous tracers. All visual effects respond only to successful rule actions; no automatic targeting, changes to aiming range, rate of fire, damage, ammo, or weapon availability. No additional audio or new weapon mechanics in this update.

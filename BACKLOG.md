@@ -1,9 +1,9 @@
 # Development backlog
 
 ## Current baseline
-Release 4.1 is live according to repository documentation. The existing day/night loop, four zombie types, five weapons, chests, upgrades, campfire/wood/walls, health/food and win/loss form the regression baseline. See [development log](DEVELOPMENT_LOG.md); real-device verification and balance questions remain open.
+Release 5.5 is the current 3D build; 4.1 is archived at /v4.1/. The existing day/night loop, four zombie types, five weapons, chests, upgrades, campfire/wood/walls, health/food and win/loss form the regression baseline. See [development log](DEVELOPMENT_LOG.md); real-device verification and balance questions remain open.
 
-## Proposed next milestone — 5.0 (3D)
+## Historical 5.0 prototype milestones
 - [ ] P0 Review and approve updated design documents and proposed 3D engineering approach; resolve any blocking control decisions.
 - [x] P1 Set up an isolated 3D preview and pinned static dependencies; do not modify the live release.
 - [ ] P1 Create and review player in front/side/back views against [player design](PLAYER_DESIGN.md).
@@ -14,7 +14,7 @@ Release 4.1 is live according to repository documentation. The existing day/nigh
 - [x] P2 Adapt the existing simulation plane, retain deterministic game rules, integrate day/night, fire, wood, walls, loot, health, upgrades and win/loss.
 - [x] P2 Integrate manual aim/combat and five current weapons, all four zombie types and distinguishable 3D visual/animation states.
 - [ ] P2 Run rule/balance regression, 3D smoke/control tests and crowded-night device checks. No gameplay rebalance without approval.
-- [ ] P3 Obtain designer approval for replacing live release; verify permanent URL, version label/title and rollback.
+- [x] P3 Designer approved replacing the live release in 5.4; permanent URL and rollback retained.
 
 ## Existing approved scope still to complete
 - [ ] Remaining weapons from the twelve-weapon roster.
@@ -22,7 +22,7 @@ Release 4.1 is live according to repository documentation. The existing day/nigh
 - [ ] Finalize all unresolved gameplay/balance decisions, including wall usefulness, fuel depletion loss, enemy aggro, boss behavior and loot tuning.
 - [ ] Polish audio, accessibility and night readability; validate performance on actual iPad/iPhone and desktop.
 
-## 5.1 work authorization
+## 5.1 historical work authorization
 Designer approved moving forward from the initial 3D preview to survival integration. Implement P2 now; visual review, actual device tests and release replacement approval remain outstanding. Original 4.1 stays live, 5.1 updates the isolated same preview URL. Do not expand unfinished 12-weapon roster or additional terrain scope in this migration.
 
 5.1 integration implemented; automated state, geometry and legacy regression checks passed. Browser/physical-device validation, visual acceptance and live URL replacement are not checked off.
@@ -44,3 +44,10 @@ Designer approved moving forward from the initial 3D preview to survival integra
 - [x] Preserve legacy 4.1 in /v4.1/ and fixed 3D snapshots; promote 5.4 to root.
 - [x] Automated regression checks: 38 tests passed.
 - [ ] Browser smoke checks: local Chromium executable unavailable; physical iPhone/iPad Safari and Chrome retests remain open.
+
+## 5.5 control and combat polish
+- [x] Reverse horizontal camera/aim input, leave vertical and joystick motion unchanged.
+- [x] Improve aiming posture, recoil, muzzle flash, projectile visibility and zombie hit/fall animation.
+- [x] Clearly distinguish meat, ammo, rare weapons and unopened chests; retain existing loot probabilities and pickup behavior.
+- [x] Automated regression checks: all 44 passed, including new aim, muzzle, corpse and loot checks.
+- [ ] Physical iPhone/iPad and WebGL playtest pending.

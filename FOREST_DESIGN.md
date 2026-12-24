@@ -14,3 +14,6 @@ Animal behavior, swimming, map dimensions, respawning and loot tables remain unr
 
 ## 5.1 scene
 The existing rule engine's deterministic map supplies actual trees, rocks and chests. A central stone-ring campfire uses animated low-poly flames; eight visible palisade sectors align with rule collision arcs. Fuel and wall/fire health are shown on HUD; depleted trees leave stumps. Chest state and loot are visible and synchronized to gameplay. Dusk transitions into a cool readable night. Unimplemented caves, water, animals and cabins remain deferred.
+
+## 5.5 loot visibility
+Give unopened existing treasure chests a readable gold marker; defeated zombies leave recognizable stylized meat, optional ammo and optional rare weapons at the actual rule-defined drop position. Ground markers and bobbing loot improve visibility in darkness. Existing chest locations, contents, pickup range and odds remain unchanged.

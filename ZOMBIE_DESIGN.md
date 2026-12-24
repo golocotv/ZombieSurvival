@@ -13,3 +13,6 @@ Translate current enemy designs into original low-poly articulated human-like si
 
 ## 5.1 integration
 Render all four existing types using the actual legacy state and configured scale/health. Use gray-green skin, tattered muted garments, outstretched/attacking arms, a lankier Fast silhouette, broad Tank and formidable Boss. No gore; distinguish type and damage via model, color and health cues. Enemy behavior, damage, pack spawning, aggro and boss nights are unchanged.
+
+## 5.5 combat feedback
+On damage, briefly flash/stagger the zombie visually without changing its speed or hitbox. At zero HP, the zombie immediately stops fighting and counting toward the wave; show a non-gory fall, a short-lived grounded body, then remove the body. The existing meat/optional ammo/optional weapon loot remains collectible independently of this visual, until picked up. Distinguish drops using clear colored shapes and a ground marker. Preserve independent 30% ammo and 5% weapon odds; no gameplay changes.

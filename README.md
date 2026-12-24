@@ -1,4 +1,4 @@
-# ZombieSurvival — Campfire Survival
+# ZombieSurvival — Campfire Survival v5.5
 
 A browser-based survival game: gather supplies by day, protect the campfire and defend against escalating zombies at night.
 
@@ -6,14 +6,15 @@ A browser-based survival game: gather supplies by day, protect the campfire and 
 
 | Version | Link |
 |---|---|
-| Latest (5.4) | [Play Zombie Survival](https://golocotv.github.io/ZombieSurvival/) |
+| Latest (5.5) | [Play Zombie Survival](https://golocotv.github.io/ZombieSurvival/) |
+| 5.5 | [Aiming and combat visuals](https://golocotv.github.io/ZombieSurvival/v5.5/) |
 | 5.4 | [3D mobile stability release](https://golocotv.github.io/ZombieSurvival/v5.4/) |
 | 5.3 | [iPhone controls preview](https://golocotv.github.io/ZombieSurvival/v5.3/) |
 | 5.2 | [Mobile control fix / 3D survival](https://golocotv.github.io/ZombieSurvival/v5.2/) |
 | 5.1 | [Original 3D survival](https://golocotv.github.io/ZombieSurvival/preview-3d/) |
 | 4.1 | [Original top-down game archive](https://golocotv.github.io/ZombieSurvival/v4.1/) |
 
-The root always serves the latest approved build; fixed-version paths preserve prior gameplay. Version 5.4 targets browser zoom, native selection and uncontrolled 3D camera zoom, with unchanged survival rules.
+The root always serves the latest approved build; fixed-version paths preserve prior gameplay. Version 5.5 fixes reversed horizontal aiming and adds firearm recoil, visible shots, zombie hit/fall animations and clearer existing loot drops. Version 5.4’s mobile protections remain in place; damage, ammunition, loot odds and other gameplay values are unchanged.
 
 ## Design documents
 - [GOAL.md](GOAL.md) — vision and requirements

@@ -1,7 +1,7 @@
 # Player character — 3D design
 
 ## Status and visual requirement
-The designer supplied the following appearance and animation specification for the next 3D iteration. It supersedes the previous top-down survivor art (including scarf/backpack as default apparel). No implementation has been made yet.
+The designer supplied the following appearance and animation specification for the next 3D iteration. It supersedes the previous top-down survivor art (including scarf/backpack as default apparel). Implemented in the 3D releases; the same appearance remains the baseline for 5.5.
 
 - Tall, slim adult human, natural human proportions, moderately wide shoulders and long legs.
 - Short, dark brown, slightly angular hair; light tan skin.
@@ -34,3 +34,6 @@ Use smooth transitions and movement-speed-linked animation to minimize sliding. 
 
 ## 5.1 integration
 Retain the original model and four animations. Add equipped-item poses, melee swing and ranged attack animation driven by successful rule actions; no change to appearance or collision. Preserve run/walk, with run at legacy maximum speed and walk at 55% as a provisional input choice.
+
+## 5.5 combat pose refinement
+Raise and align equipped ranged weapons to the manual heading at night, with readable support-arm pose for long guns, slight visual recoil and brief muzzle flash on a successful shot. Keep leg movement responsive while aiming and preserve the original model and gameplay hitboxes.
